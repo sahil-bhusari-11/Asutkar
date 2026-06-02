@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>32 Smiles Dental Clinic | Dentist in Khamla Nagpur</title>
+<meta name="description" content="32 Smiles Dental Clinic in Khamla, Nagpur. Expert dental implants, root canal, smile designing, teeth whitening and advanced dental care by Dr. Asutkar.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --cream: #faf8f4;
+    --warm-white: #fff9f2;
+    --deep: #1a1208;
+    --gold: #c9a84c;
+    --gold-light: #e8cf89;
+    --teal: #2d6e6e;
+    --teal-light: #3d9090;
+    --blush: #f0e6d6;
+    --text: #2a2015;
+    --muted: #7a6e60;
+    --border: rgba(201,168,76,0.25);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 48px;
+    background: rgba(250,248,244,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-weight: 600; letter-spacing: 0.02em;
+    color: var(--deep);
+    display: flex; align-items: center; gap: 10px;
+  }
+
+  .nav-logo span { color: var(--gold); }
+  .logo-tooth { font-size: 20px; }
+
+  .nav-links { display: flex; gap: 36px; list-style: none; }
+  .nav-links a {
+    font-size: 13px; font-weight: 400; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--muted);
+    text-decoration: none; transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+
+  .nav-cta {
+    background: var(--teal); color: #fff;
+    padding: 10px 24px; border-radius: 2px;
+    font-size: 13px; font-weight: 500; letter-spacing: 0.05em;
+    text-decoration: none; transition: background 0.2s;
+  }
+  .nav-cta:hover { background: var(--teal-light); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: grid; grid-template-columns: 1fr 1fr;
+    padding-top: 80px;
+    position: relative; overflow: hidden;
+  }
+
+  .hero-bg-text {
+    position: absolute; top: 50%; left: -4%;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(120px, 18vw, 220px);
+    font-weight: 300; color: rgba(201,168,76,0.07);
+    white-space: nowrap; transform: translateY(-50%);
+    pointer-events: none; user-select: none;
+    animation: fadeSlide 1.2s ease forwards;
+  }
+
+  @keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(-45%) translateX(-30px); }
+    to { opacity: 1; transform: translateY(-50%) translateX(0); }
+  }
+
+  .hero-left {
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 80px 60px 80px 80px;
+    position: relative; z-index: 2;
+    animation: heroIn 1s ease 0.2s both;
+  }
+
+  @keyframes heroIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--blush); border: 1px solid var(--border);
+    padding: 6px 16px; border-radius: 100px;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--gold); font-weight: 500;
+    margin-bottom: 28px; width: fit-content;
+  }
+
+  .hero-badge::before {
+    content: ''; width: 6px; height: 6px; background: var(--gold);
+    border-radius: 50%; animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.8); }
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 5vw, 68px);
+    font-weight: 300; line-height: 1.1;
+    color: var(--deep); margin-bottom: 12px;
+  }
+
+  .hero h1 em { font-style: italic; color: var(--teal); }
+
+  .hero-sub {
+    font-size: 15px; color: var(--muted); line-height: 1.7;
+    max-width: 380px; margin: 24px 0 40px;
+  }
+
+  .hero-actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+
+  .btn-primary {
+    background: var(--teal); color: #fff;
+    padding: 14px 32px; border-radius: 2px;
+    font-size: 14px; font-weight: 500; letter-spacing: 0.04em;
+    text-decoration: none; transition: all 0.25s;
+    box-shadow: 0 4px 20px rgba(45,110,110,0.3);
+  }
+  .btn-primary:hover { background: var(--teal-light); transform: translateY(-1px); box-shadow: 0 8px 28px rgba(45,110,110,0.35); }
+
+  .btn-ghost {
+    color: var(--text); font-size: 14px; font-weight: 400;
+    text-decoration: none; display: flex; align-items: center; gap: 8px;
+    transition: color 0.2s;
+  }
+  .btn-ghost:hover { color: var(--gold); }
+  .btn-ghost .arrow { transition: transform 0.2s; }
+  .btn-ghost:hover .arrow { transform: translateX(4px); }
+
+  .hero-stats {
+    display: flex; gap: 32px; margin-top: 52px;
+    padding-top: 36px; border-top: 1px solid var(--border);
+  }
+
+  .stat { display: flex; flex-direction: column; gap: 4px; }
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px; font-weight: 600; color: var(--deep); line-height: 1;
+  }
+  .stat-num span { color: var(--gold); }
+  .stat-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
+
+  /* HERO RIGHT */
+  .hero-right {
+    position: relative; overflow: hidden;
+    background: linear-gradient(135deg, var(--teal) 0%, #1a4040 100%);
+    animation: heroIn 1s ease 0.4s both;
+  }
+
+  .hero-right-inner {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 60px 56px;
+  }
+
+  .hero-pattern {
+    position: absolute; inset: 0; opacity: 0.06;
+    background-image: radial-gradient(circle, #fff 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+
+  .card-floating {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 12px; padding: 28px 32px;
+    margin-bottom: 20px; position: relative; z-index: 2;
+    transition: transform 0.3s; cursor: default;
+  }
+  .card-floating:hover { transform: translateY(-3px); }
+
+  .card-floating h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-weight: 400; color: #fff;
+    margin-bottom: 8px;
+  }
+
+  .card-floating p { font-size: 13px; color: rgba(255,255,255,0.7); line-height: 1.6; }
+
+  .rating-card {
+    background: var(--gold);
+    border-radius: 12px; padding: 22px 28px;
+    position: relative; z-index: 2;
+    display: flex; align-items: center; gap: 20px;
+  }
+
+  .rating-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px; font-weight: 600; color: var(--deep); line-height: 1;
+  }
+
+  .rating-stars { font-size: 16px; letter-spacing: 2px; color: var(--deep); margin-bottom: 4px; }
+  .rating-text { font-size: 12px; color: rgba(26,18,8,0.7); }
+
+  /* DECORATIVE DIVIDER */
+  .divider {
+    text-align: center; padding: 20px 0;
+    display: flex; align-items: center; gap: 24px;
+    max-width: 900px; margin: 0 auto;
+  }
+  .divider::before, .divider::after {
+    content: ''; flex: 1; height: 1px; background: var(--border);
+  }
+  .divider-icon { color: var(--gold); font-size: 18px; }
+
+  /* SERVICES */
+  .section { padding: 96px 80px; }
+  .section-label {
+    font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em;
+    color: var(--gold); font-weight: 500; margin-bottom: 12px;
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(32px, 4vw, 52px); font-weight: 300;
+    color: var(--deep); line-height: 1.15; margin-bottom: 16px;
+  }
+  .section-title em { font-style: italic; color: var(--teal); }
+  .section-sub { font-size: 15px; color: var(--muted); max-width: 480px; line-height: 1.7; }
+
+  .services-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 2px; margin-top: 56px;
+    border: 2px solid var(--border); border-radius: 4px; overflow: hidden;
+  }
+
+  .service-item {
+    padding: 40px 28px; background: var(--warm-white);
+    border-right: 2px solid var(--border);
+    transition: all 0.3s; cursor: default; position: relative; overflow: hidden;
+  }
+  .service-item:last-child { border-right: none; }
+  .service-item::before {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0;
+    height: 3px; background: linear-gradient(90deg, var(--teal), var(--gold));
+    transform: scaleX(0); transition: transform 0.3s; transform-origin: left;
+  }
+  .service-item:hover { background: #fff; transform: translateY(-2px); box-shadow: 0 8px 32px rgba(0,0,0,0.06); }
+  .service-item:hover::before { transform: scaleX(1); }
+
+  .service-icon {
+    font-size: 28px; margin-bottom: 16px; display: block;
+  }
+
+  .service-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px; font-weight: 600; color: var(--deep);
+    margin-bottom: 10px;
+  }
+
+  .service-desc { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+  /* ABOUT */
+  .about {
+    background: var(--deep); padding: 96px 80px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+    align-items: center;
+  }
+
+  .about-left {}
+  .about .section-label { color: var(--gold); }
+  .about .section-title { color: #fff; }
+  .about .section-sub { color: rgba(255,255,255,0.6); max-width: 420px; }
+
+  .doctor-card {
+    margin-top: 36px; padding: 28px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 8px; display: flex; gap: 20px; align-items: center;
+  }
+
+  .doc-avatar {
+    width: 60px; height: 60px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--teal), var(--gold));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; flex-shrink: 0;
+  }
+
+  .doc-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px; font-weight: 600; color: #fff; margin-bottom: 4px;
+  }
+
+  .doc-title { font-size: 12px; color: var(--gold-light); letter-spacing: 0.05em; }
+
+  .about-right {}
+
+  .feature-list { display: flex; flex-direction: column; gap: 20px; }
+
+  .feature-item {
+    display: flex; gap: 18px; align-items: flex-start;
+    padding: 22px; background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.07); border-radius: 6px;
+    transition: border-color 0.3s;
+  }
+  .feature-item:hover { border-color: rgba(201,168,76,0.25); }
+
+  .feature-icon {
+    width: 40px; height: 40px; border-radius: 8px;
+    background: rgba(201,168,76,0.12);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px; flex-shrink: 0;
+  }
+
+  .feature-text h4 {
+    font-size: 15px; font-weight: 500; color: #fff; margin-bottom: 4px;
+  }
+  .feature-text p { font-size: 13px; color: rgba(255,255,255,0.5); line-height: 1.5; }
+
+  /* TESTIMONIALS */
+  .testimonials { padding: 96px 80px; background: var(--blush); }
+  .testimonials-header { text-align: center; margin-bottom: 56px; }
+
+  .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+  .review-card {
+    background: var(--warm-white);
+    border: 1px solid var(--border);
+    border-radius: 8px; padding: 32px;
+    position: relative; transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .review-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+
+  .review-card::before {
+    content: '\201C';
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 80px; color: var(--gold); opacity: 0.2;
+    position: absolute; top: 10px; left: 20px; line-height: 1;
+  }
+
+  .review-stars { font-size: 14px; letter-spacing: 2px; color: var(--gold); margin-bottom: 16px; }
+  .review-text { font-size: 14px; color: var(--text); line-height: 1.7; margin-bottom: 20px; font-style: italic; }
+  .review-author { font-size: 13px; font-weight: 500; color: var(--teal); }
+
+  /* LOCATION + HOURS */
+  .info-section {
+    padding: 96px 80px; display: grid;
+    grid-template-columns: 1fr 1fr; gap: 64px; align-items: start;
+  }
+
+  .hours-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px; font-weight: 300; color: var(--deep); margin-bottom: 28px;
+  }
+
+  .hours-row {
+    display: flex; justify-content: space-between;
+    padding: 14px 0; border-bottom: 1px solid var(--border);
+    font-size: 14px;
+  }
+  .hours-day { color: var(--muted); }
+  .hours-time { font-weight: 500; color: var(--text); }
+  .hours-time.closed { color: #c0392b; }
+
+  .map-placeholder {
+    background: linear-gradient(135deg, #2d6e6e15, #c9a84c15);
+    border: 2px dashed var(--border);
+    border-radius: 8px; padding: 48px 32px; text-align: center;
+  }
+
+  .map-icon { font-size: 40px; margin-bottom: 16px; }
+  .map-addr {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-weight: 400; color: var(--deep);
+    line-height: 1.4; margin-bottom: 12px;
+  }
+  .map-sub { font-size: 13px; color: var(--muted); line-height: 1.7; margin-bottom: 24px; }
+
+  .map-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--teal); color: #fff;
+    padding: 12px 28px; border-radius: 4px;
+    font-size: 13px; font-weight: 500; text-decoration: none;
+    transition: background 0.2s;
+  }
+  .map-btn:hover { background: var(--teal-light); }
+
+  /* CTA BANNER */
+  .cta-banner {
+    background: linear-gradient(135deg, var(--teal) 0%, #1a4040 60%, #0d2828 100%);
+    padding: 80px; text-align: center; position: relative; overflow: hidden;
+  }
+
+  .cta-banner::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse at center, rgba(201,168,76,0.15) 0%, transparent 70%);
+  }
+
+  .cta-banner h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(32px, 5vw, 56px); font-weight: 300;
+    color: #fff; margin-bottom: 16px; position: relative;
+  }
+  .cta-banner h2 em { color: var(--gold-light); font-style: italic; }
+  .cta-banner p { font-size: 16px; color: rgba(255,255,255,0.7); margin-bottom: 36px; position: relative; }
+
+  .cta-actions { display: flex; justify-content: center; gap: 20px; position: relative; flex-wrap: wrap; }
+
+  .btn-gold {
+    background: var(--gold); color: var(--deep);
+    padding: 15px 36px; border-radius: 2px;
+    font-size: 14px; font-weight: 600; letter-spacing: 0.04em;
+    text-decoration: none; transition: all 0.25s;
+    box-shadow: 0 4px 20px rgba(201,168,76,0.4);
+  }
+  .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(201,168,76,0.5); }
+
+  .btn-outline-white {
+    border: 1.5px solid rgba(255,255,255,0.4); color: #fff;
+    padding: 15px 36px; border-radius: 2px;
+    font-size: 14px; font-weight: 400; letter-spacing: 0.04em;
+    text-decoration: none; transition: all 0.25s;
+  }
+  .btn-outline-white:hover { border-color: #fff; background: rgba(255,255,255,0.08); }
+
+  /* FOOTER */
+  footer {
+    background: var(--deep); padding: 48px 80px;
+    display: flex; justify-content: space-between; align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.05); flex-wrap: wrap; gap: 20px;
+  }
+
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px; font-weight: 400; color: rgba(255,255,255,0.9);
+  }
+  .footer-logo span { color: var(--gold); }
+
+  .footer-text { font-size: 12px; color: rgba(255,255,255,0.35); letter-spacing: 0.05em; }
+
+  /* SCROLL ANIMATIONS */
+  .animate-up {
+    opacity: 0; transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .animate-up.visible { opacity: 1; transform: translateY(0); }
+
+  /* Mobile responsive */
+  @media (max-width: 900px) {
+    nav { padding: 16px 24px; }
+    .nav-links { display: none; }
+    .hero { grid-template-columns: 1fr; }
+    .hero-left { padding: 40px 24px; }
+    .hero-right { min-height: 400px; }
+    .hero-right-inner { padding: 32px 24px; }
+    .section, .testimonials, .info-section, .cta-banner { padding: 60px 24px; }
+    .about { grid-template-columns: 1fr; padding: 60px 24px; gap: 40px; }
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .reviews-grid { grid-template-columns: 1fr; }
+    .info-section { grid-template-columns: 1fr; }
+    footer { flex-direction: column; text-align: center; padding: 36px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <span class="logo-tooth">🦷</span>
+    Dr. Asutkar's <span>&nbsp;32 Smiles</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Visit Us</a></li>
+  </ul>
+  <a href="tel:+91YOURNUMBER" class="nav-cta">📞 Book Appointment</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-text">32</div>
+
+  <div class="hero-left">
+    <div class="hero-badge">Rated 4.9 ★ on Justdial · Nagpur</div>
+    <h1>Your Smile<br>is Our <em>Masterpiece</em></h1>
+    <p class="hero-sub">Advanced dental care combining artistry and precision — from implants to complete smile transformations, trusted by hundreds of patients across Nagpur.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Book a Consultation</a>
+      <a href="#services" class="btn-ghost">Explore Services <span class="arrow">→</span></a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">4.9<span>★</span></div>
+        <div class="stat-label">Patient Rating</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">1</div>
+        <div class="stat-label">Branch in Nagpur</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">8<span>+</span></div>
+        <div class="stat-label">Specializations</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-pattern"></div>
+    <div class="hero-right-inner">
+      <div class="card-floating">
+        <h3>🌟 Smile Design</h3>
+        <p>Cosmetic transformations tailored to your face, personality & goals — with digital preview before treatment.</p>
+      </div>
+      <div class="card-floating">
+        <h3>🔩 Dental Implants</h3>
+        <p>Permanent, natural-looking replacements by a specialist with MDS in Oral Implantology.</p>
+      </div>
+      <div class="rating-card">
+        <div>
+          <div class="rating-num">4.9</div>
+        </div>
+        <div>
+          <div class="rating-stars">★★★★★</div>
+          <div class="rating-text">Based on 25 verified reviews<br>on Justdial</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="section-label">What We Offer</div>
+  <div class="section-title">Comprehensive <em>Dental Care</em></div>
+  <p class="section-sub">From routine check-ups to advanced surgical procedures, every treatment is performed with precision and care.</p>
+
+  <div class="services-grid animate-up">
+    <div class="service-item">
+      <span class="service-icon">🔩</span>
+      <div class="service-name">Dental Implants</div>
+      <p class="service-desc">Permanent tooth replacement with titanium implants — lifetime results, natural feel.</p>
+    </div>
+    <div class="service-item">
+      <span class="service-icon">🦷</span>
+      <div class="service-name">Root Canal Treatment</div>
+      <p class="service-desc">Pain-free RCT with modern techniques to save infected or damaged teeth.</p>
+    </div>
+    <div class="service-item">
+      <span class="service-icon">✨</span>
+      <div class="service-name">Teeth Whitening</div>
+      <p class="service-desc">Professional-grade whitening for a visibly brighter smile in a single visit.</p>
+    </div>
+    <div class="service-item">
+      <span class="service-icon">😁</span>
+      <div class="service-name">Smile Designing</div>
+      <p class="service-desc">Artistic cosmetic dentistry for a complete aesthetic transformation.</p>
+    </div>
+    <div class="service-item" style="border-top:2px solid var(--border)">
+      <span class="service-icon">🩺</span>
+      <div class="service-name">Gum Treatment</div>
+      <p class="service-desc">Periodontic care for gum disease, recession, and long-term gum health.</p>
+    </div>
+    <div class="service-item" style="border-top:2px solid var(--border)">
+      <span class="service-icon">😬</span>
+      <div class="service-name">Orthodontics</div>
+      <p class="service-desc">Braces and aligners to straighten teeth and correct bite issues.</p>
+    </div>
+    <div class="service-item" style="border-top:2px solid var(--border)">
+      <span class="service-icon">🏥</span>
+      <div class="service-name">Oral Surgery</div>
+      <p class="service-desc">Maxillofacial surgery, extractions and advanced oral procedures.</p>
+    </div>
+    <div class="service-item" style="border-top:2px solid var(--border); border-right:none">
+      <span class="service-icon">🦿</span>
+      <div class="service-name">Prosthetics & Dentures</div>
+      <p class="service-desc">Custom dentures and prosthetics for full function and confident appearance.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-left animate-up">
+    <div class="section-label">Meet the Experts</div>
+    <div class="section-title">Specialists <em>You Can Trust</em></div>
+    <p class="section-sub">Led by a team with post-graduate specializations, 32 Smiles combines clinical excellence with a genuinely patient-first philosophy.</p>
+
+    <div class="doctor-card">
+      <div class="doc-avatar">👨‍⚕️</div>
+      <div>
+        <div class="doc-name">Dr. Hrishikesh Asutkar</div>
+        <div class="doc-title">BDS, MDS — Periodontics & Oral Implantology</div>
+      </div>
+    </div>
+    <div class="doctor-card" style="margin-top:16px">
+      <div class="doc-avatar">👩‍⚕️</div>
+      <div>
+        <div class="doc-name">Dr. Yogina Asutkar</div>
+        <div class="doc-title">Specialist in Prosthetics & Dentures</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="about-right animate-up">
+    <div class="feature-list">
+      <div class="feature-item">
+        <div class="feature-icon">🏆</div>
+        <div class="feature-text">
+          <h4>Advanced & Modern Clinic</h4>
+          <p>State-of-the-art equipment and sterilization protocols for the safest possible care.</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">💬</div>
+        <div class="feature-text">
+          <h4>Clear Communication</h4>
+          <p>Patients consistently praise the team for explaining procedures in plain language — no jargon.</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🧘</div>
+        <div class="feature-text">
+          <h4>Comfortable Experience</h4>
+          <p>Anxiety-friendly environment with a calm, supportive approach for every patient.</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">📍</div>
+        <div class="feature-text">
+          <h4>Multiple Locations</h4>
+          <p>Conveniently located in Khamla, Nagpur for easy access and personalized dental care.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="reviews">
+  <div class="testimonials-header animate-up">
+    <div class="section-label">Patient Reviews</div>
+    <div class="section-title">What <em>Our Patients</em> Say</div>
+  </div>
+
+  <div class="reviews-grid">
+    <div class="review-card animate-up">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Dr. Asutkar explained my entire root canal procedure step by step. I was nervous, but the experience was completely painless. Outstanding clinic!</p>
+      <div class="review-author">— Priya M., Nagpur</div>
+    </div>
+    <div class="review-card animate-up" style="transition-delay:0.1s">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Got dental implants done here. The results are indistinguishable from real teeth. Very modern setup, extremely professional team.</p>
+      <div class="review-author">— Rohit K., Nagpur</div>
+    </div>
+    <div class="review-card animate-up" style="transition-delay:0.2s">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">My smile makeover was done perfectly. The clinic is spotless and the doctors are incredibly patient and kind. Highly recommended!</p>
+      <div class="review-author">— Sneha D., Nagpur</div>
+    </div>
+  </div>
+</section>
+
+<!-- INFO -->
+<section class="info-section" id="contact">
+  <div class="animate-up">
+    <div class="hours-title">Clinic Hours</div>
+    <div class="hours-row"><span class="hours-day">Monday</span><span class="hours-time">10:30 AM – 1:30 PM</span></div>
+    <div class="hours-row"><span class="hours-day">Tuesday</span><span class="hours-time">10:30 AM – 1:30 PM</span></div>
+    <div class="hours-row"><span class="hours-day">Wednesday</span><span class="hours-time">10:30 AM – 1:30 PM</span></div>
+    <div class="hours-row"><span class="hours-day">Thursday</span><span class="hours-time">10:30 AM – 1:30 PM</span></div>
+    <div class="hours-row"><span class="hours-day">Friday</span><span class="hours-time">10:30 AM – 1:30 PM</span></div>
+    <div class="hours-row"><span class="hours-day">Saturday</span><span class="hours-time">10:30 AM – 1:30 PM</span></div>
+    <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time closed">Closed</span></div>
+    <p style="margin-top:24px; font-size:13px; color:var(--muted); line-height:1.6;">Evening slots may be available — call ahead to confirm your preferred appointment time.</p>
+  </div>
+
+  <div class="animate-up" style="transition-delay:0.15s">
+    <div class="map-placeholder">
+      <div class="map-icon">📍</div>
+      <div class="map-addr">32 Smiles Dental Clinic<br>Khamla, Nagpur</div>
+      <p class="map-sub">
+        Opposite Khamla Sabzi Market<br>
+        Nagpur
+      </p>
+      <a href="https://maps.google.com/?q=32+Smiles+Khamla+Nagpur" target="_blank" class="map-btn">📍 Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <h2>Ready for Your <em>Dream Smile?</em></h2>
+  <p>Book a consultation with Nagpur's most trusted dental specialists — no waiting, no hassle.</p>
+  <div class="cta-actions">
+    <a href="tel:+91 8484080671" class="btn-gold">📞 Call to Book Now</a>
+    <a href="https://wa.me/918484080671?text=Hi%20This%20is%20sahil" class="btn-outline-white">💬 WhatsApp Us</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">🦷 Dr. Asutkar's <span>32 Smiles</span></div>
+  <div class="footer-text">© 2025 · Khamla, Nagpur · All Rights Reserved</div>
+  <div class="footer-text">Rated 4.9 ★ on Justdial</div>
+</footer>
+
+<script>
+  // Scroll animation
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(el => {
+      if (el.isIntersecting) {
+        el.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.animate-up').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
